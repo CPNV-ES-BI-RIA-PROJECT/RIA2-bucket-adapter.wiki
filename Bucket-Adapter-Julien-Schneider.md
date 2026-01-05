@@ -1,11 +1,12 @@
 # Bucket Adapter
 ## Description du projet
 
-Ce projet est réaliser durant le module BI1 du deuxième trimestre de la seconde année d'école supéreur de Sainte-Croix.
-C'est un micro-service qui à pour but de pouvoir choisir avec quelle provider communique afin d'effectuer un "Extract". Le micro-service doit être scallable et abstrait afin d'ajouter facilement d'autre provider sans toucher au code passé.
+Ce projet est réalisé dans le cadre du module BI1 du deuxième trimestre de la deuxième année de l’École supérieure de Sainte-Croix.
+Il s’agit d’un micro-service dont le but est de pouvoir choisir avec quel provider communiquer afin d’effectuer un « extract ». Le micro-service doit être scalable et abstrait, afin de permettre l’ajout facile d’autres providers sans modifier le code existant.
 
 ## Choix technologique
-Voici mon tableau de critère de choix (5 = Max, 1 = Min):
+
+Voici mon tableau de critères de choix (5 = Max, 1 = Min):
 
 | **Critère**                              | **SpringBoot Maven** | **FastAPI** **Python** | **Ruby on Rails (API mode)** |
 | ---------------------------------------- | -------------------- | ---------------------- | ---------------------------- |
